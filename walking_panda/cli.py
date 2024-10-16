@@ -1,4 +1,3 @@
-
 from . import panda
 import argparse
 
@@ -14,6 +13,9 @@ def cli():
                         default="grey")
 
     parser.add_argument("--secondPanda", help="Adding second panda", action="store_true", default=False)
+
+    parser.add_argument("--pandaColour", help="Change the color of panda", type=float, nargs=4,
+                        default=[1.0, 1.0, 1.0, 1.0])
 
     args = parser.parse_args()
 

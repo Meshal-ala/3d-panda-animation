@@ -36,3 +36,10 @@ To run the project, use the following command:
 `--secondPanda`: Enable the display of a second panda in the scene.
 
 `python walking_panda.py --secondPanda`.
+
+#### Panda Colour:
+
+`--pandaColour <R G B A>`: Set the color of the panda in RGBA format. Each value should be a float between `0.0` and 
+`1.0`. Default is `[1.0, 1.0, 1.0, 1.0]` (white).
+
+`python walking_panda.py --pandaColour 0.345 0.149 0.541 1.0`.

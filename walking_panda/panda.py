@@ -5,8 +5,12 @@ from direct.actor.Actor import Actor
 
 
 class WalkingPanda(ShowBase):
-    def __init__(self, no_rotate=False, scale=1.0, background='grey', secondPanda=False):
+    def __init__(self, no_rotate=False, scale=1.0, background='grey', secondPanda=False, pandaColour=None):
         ShowBase.__init__(self)
+
+        # Panda Colour
+        if pandaColour is None:
+            pandaColour = [1.0, 1.0, 1.0, 1.0]
 
         # Set the background color.
         self.setBackgroundColor(self._get_color(background))
@@ -26,6 +30,7 @@ class WalkingPanda(ShowBase):
         self.pandaActor1 = Actor("models/panda-model",
                                  {"walk": "models/panda-walk4"})
         self.pandaActor1.setScale(scale * 0.005, scale * 0.005, scale * 0.005)
+        self.pandaActor1.setColor(*pandaColour)
         self.pandaActor1.reparentTo(self.render)
         # Loop its animation.
         self.pandaActor1.loop("walk")
@@ -59,3 +64,4 @@ class WalkingPanda(ShowBase):
         self.camera.setPos(20 * sin(angleRadians), -20.0 * cos(angleRadians), 3)
         self.camera.setHpr(angleDegrees, 0, 0)
         return Task.cont
+
