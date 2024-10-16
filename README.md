@@ -18,3 +18,9 @@ To run the project, use the following command:
 `--no-rotate`: To stop the rotation, use the following command:
 
 `python walking_panda.py --no-rotate`.
+
+### Scale:
+
+`--scale=<value>`:To Set the scale of the panda. The default value is 1.0.
+
+`python walking_panda.py --scale 3.0`.

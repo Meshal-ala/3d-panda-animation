@@ -5,7 +5,7 @@ from direct.actor.Actor import Actor
 
 
 class WalkingPanda(ShowBase):
-    def __init__(self, no_rotate=False):
+    def __init__(self, no_rotate=False, scale=1.0):
         ShowBase.__init__(self)
 
 
@@ -23,7 +23,7 @@ class WalkingPanda(ShowBase):
         # Load and transform the panda actor.
         self.pandaActor1 = Actor("models/panda-model",
                                  {"walk": "models/panda-walk4"})
-        self.pandaActor1.setScale(0.005, 0.005, 0.005)
+        self.pandaActor1.setScale(scale * 0.005, scale * 0.005, scale * 0.005)
         self.pandaActor1.reparentTo(self.render)
         # Loop its animation.
         self.pandaActor1.loop("walk")
