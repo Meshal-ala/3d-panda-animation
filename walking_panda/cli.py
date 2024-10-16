@@ -1,3 +1,4 @@
+
 from . import panda
 import argparse
 
@@ -11,6 +12,9 @@ def cli():
 
     parser.add_argument("--background", help="Set the background color of the environment", type=str,
                         default="grey")
+
+    parser.add_argument("--secondPanda", help="Adding second panda", action="store_true", default=False)
+
     args = parser.parse_args()
 
     walking = panda.WalkingPanda(**vars(args))

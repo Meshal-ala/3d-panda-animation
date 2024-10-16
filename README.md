@@ -30,3 +30,9 @@ To run the project, use the following command:
 `--background <colour>`: Set the background colour of the environment. The default color is `grey`.
 
 `python walking_panda.py --background blue`
+
+### Second Panda:
+
+`--secondPanda`: Enable the display of a second panda in the scene.
+
+`python walking_panda.py --secondPanda`.

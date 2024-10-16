@@ -5,7 +5,7 @@ from direct.actor.Actor import Actor
 
 
 class WalkingPanda(ShowBase):
-    def __init__(self, no_rotate=False, scale=1.0, background='grey'):
+    def __init__(self, no_rotate=False, scale=1.0, background='grey', secondPanda=False):
         ShowBase.__init__(self)
 
         # Set the background color.
@@ -29,6 +29,17 @@ class WalkingPanda(ShowBase):
         self.pandaActor1.reparentTo(self.render)
         # Loop its animation.
         self.pandaActor1.loop("walk")
+
+        # Add Second Panda.
+        if secondPanda:
+            self.secondPanda = Actor("models/panda-model",
+                                     {"walk": "models/panda-walk4"})
+            self.secondPanda.setScale(0.005, 0.005, 0.005)
+            self.secondPanda.reparentTo(self.render)
+            self.secondPanda.setPos(5, 0, 0)
+            # Loop its animation.
+            self.secondPanda.loop("walk")
+
 
 
     def _get_color(self, colour_name):
