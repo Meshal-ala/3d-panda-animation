@@ -5,9 +5,11 @@ from direct.actor.Actor import Actor
 
 
 class WalkingPanda(ShowBase):
-    def __init__(self, no_rotate=False, scale=1.0):
+    def __init__(self, no_rotate=False, scale=1.0, background='grey'):
         ShowBase.__init__(self)
 
+        # Set the background color.
+        self.setBackgroundColor(self._get_color(background))
 
         # Load the environment model.
         self.scene = self.loader.loadModel("models/environment")
@@ -28,6 +30,17 @@ class WalkingPanda(ShowBase):
         # Loop its animation.
         self.pandaActor1.loop("walk")
 
+
+    def _get_color(self, colour_name):
+        colors = {
+            'white': (1, 1, 1, 1),
+            'black': (0, 0, 0, 1),
+            'red': (1, 0, 0, 1),
+            'green': (0, 1, 0, 1),
+            'blue': (0, 0, 1, 1),
+            'grey': (0.5, 0.5, 0.5, 1)
+        }
+        return colors.get(colour_name, (1, 1, 1, 1))
 
     def spinCameraTask(self, task):
         angleDegrees = task.time * 6.0

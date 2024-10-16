@@ -24,3 +24,9 @@ To run the project, use the following command:
 `--scale=<value>`:To Set the scale of the panda. The default value is 1.0.
 
 `python walking_panda.py --scale 3.0`.
+
+### Background Colour:
+
+`--background <colour>`: Set the background colour of the environment. The default color is `grey`.
+
+`python walking_panda.py --background blue`
