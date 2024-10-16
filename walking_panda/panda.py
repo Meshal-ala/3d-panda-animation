@@ -5,7 +5,8 @@ from direct.actor.Actor import Actor
 
 
 class WalkingPanda(ShowBase):
-    def __init__(self, no_rotate=False, scale=1.0, background='grey', secondPanda=False, pandaColour=None):
+    def __init__(self, no_rotate=False, scale=1.0, background='grey', secondPanda=False, pandaColour=None,
+                 playAudio=False):
         ShowBase.__init__(self)
 
         # Panda Colour
@@ -20,6 +21,12 @@ class WalkingPanda(ShowBase):
         self.scene.reparentTo(self.render)
         self.scene.setScale(0.25, 0.25, 0.25)
         self.scene.setPos(-8, 42, 0)
+
+        # Load sound.
+        if playAudio == True:
+            self.audio = self.loader.loadSfx("Audio.mp3")
+            self.audio.setLoop(True)
+            self.audio.play()
 
         # Add the spinCameraTask procedure to the task manager.
         if no_rotate == False:

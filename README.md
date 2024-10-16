@@ -43,3 +43,9 @@ To run the project, use the following command:
 `1.0`. Default is `[1.0, 1.0, 1.0, 1.0]` (white).
 
 `python walking_panda.py --pandaColour 0.345 0.149 0.541 1.0`.
+
+### Audio:
+
+`--playAudio`: Enable audio playback during the animation.
+
+`python walking_panda.py --playAudio`.

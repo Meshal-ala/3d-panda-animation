@@ -17,6 +17,9 @@ def cli():
     parser.add_argument("--pandaColour", help="Change the color of panda", type=float, nargs=4,
                         default=[1.0, 1.0, 1.0, 1.0])
 
+    parser.add_argument("--playAudio", help="adding sound on the background", action="store_true",
+                        default=False)
+
     args = parser.parse_args()
 
     walking = panda.WalkingPanda(**vars(args))
