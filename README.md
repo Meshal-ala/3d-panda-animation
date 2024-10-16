@@ -49,3 +49,10 @@ To run the project, use the following command:
 `--playAudio`: Enable audio playback during the animation.
 
 `python walking_panda.py --playAudio`.
+
+### Multiple Options:
+
+To run the project with multiple options, you can combine them in one command:
+
+`python walking_panda.py --no-rotate --scale 0.4 --background blue --secondPanda --pandaColour 0.345 0.149 0.541 1.0 
+--playAudio`.
