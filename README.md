@@ -1,9 +1,20 @@
-CSC1034: Practical 1
-====================
+# CSC1034: Project 1
 
-Portfolio 1
-===========
+## Panda3D Walking Panda Project:
 
-This package is build as a part of the CSC1034: Portfolio-1.
+This project allows you to visualize a walking panda in a 3D environment using Panda3D. You can customize the 
+appearance and behavior of the panda using various command-line options.
 
-Type `python hello_world.py` to see some useful information.
+## Usage:
+
+To run the project, use the following command:
+
+`python walking_panda.py`.
+
+## Command Line Options:
+
+### Rotation:
+
+`--no-rotate`: To stop the rotation, use the following command:
+
+`python walking_panda.py --no-rotate`.
