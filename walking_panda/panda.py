@@ -46,7 +46,7 @@ class WalkingPanda(ShowBase):
         if secondPanda:
             self.secondPanda = Actor("models/panda-model",
                                      {"walk": "models/panda-walk4"})
-            self.secondPanda.setScale(0.005, 0.005, 0.005)
+            self.secondPanda.setScale( scale * 0.005, scale * 0.005, scale * 0.005)
             self.secondPanda.reparentTo(self.render)
             self.secondPanda.setPos(5, 0, 0)
             # Loop its animation.
